@@ -1,0 +1,6 @@
+streamlit
+pypdf
+chromadb
+google-genai
+pypdfium2
+pyobjc-framework-Vision; sys_platform == "darwin"
